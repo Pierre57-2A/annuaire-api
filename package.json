@@ -1,0 +1,23 @@
+{
+  "name": "annuaire-api",
+  "version": "1.1.0",
+  "private": true,
+  "description": "API REST d'annuaire d'entreprise : employés, services et sites",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0"
+  }
+}
